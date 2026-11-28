@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4AC26C54-BE51-4FDB-A115-6E2F2B3650E1}</ProjectGuid>
+    <RootNamespace>foo_dop</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>14.0.24627.0</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)$(Configuration)\$(ProjectName)\</IntDir>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);$(ProjectDir)..\foobar2000;$(ProjectDir)..;</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)$(Configuration)\$(ProjectName)\</IntDir>
+    <IncludePath>$(VC_IncludePath);$(WindowsSDK_IncludePath);$(ProjectDir)..\foobar2000;$(ProjectDir)..;</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+      <HeaderFileName />
+    </Midl>
+    <ClCompile>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <AssemblerOutput />
+      <WarningLevel>Level3</WarningLevel>
+      <EnableEnhancedInstructionSet>NoExtensions</EnableEnhancedInstructionSet>
+      <AdditionalOptions>/Zc:threadSafeInit- %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0809</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>comctl32.lib;../MobileDeviceSign/iTunesCrypt.lib;../foobar2000/shared/shared.lib;Setupapi.lib;GdiPlus.lib;uxtheme.lib;Ws2_32.lib;shell32.lib;Shlwapi.lib;strmiids.lib;Quartz.lib;usp10.lib;mfuuid.lib;Windowscodecs.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>DebugFastLink</GenerateDebugInformation>
+      <GenerateMapFile>true</GenerateMapFile>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <DataExecutionPrevention />
+      <SubSystem>Windows</SubSystem>
+      <FullProgramDatabaseFile>true</FullProgramDatabaseFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+      <HeaderFileName />
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <AssemblerOutput>All</AssemblerOutput>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <AdditionalOptions>/Zc:threadSafeInit- %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <EnableEnhancedInstructionSet>NoExtensions</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0809</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>comctl32.lib;../MobileDeviceSign/iTunesCrypt.lib;../foobar2000/shared/shared.lib;Setupapi.lib;GdiPlus.lib;uxtheme.lib;Ws2_32.lib;shell32.lib;Shlwapi.lib;strmiids.lib;Quartz.lib;usp10.lib;mfuuid.lib;Windowscodecs.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateMapFile>true</GenerateMapFile>
+      <DataExecutionPrevention />
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="actions_base.h" />
+    <ClInclude Include="bplist.h" />
+    <ClInclude Include="browse.h" />
+    <ClInclude Include="cfobject.h" />
+    <ClInclude Include="chapter.h" />
+    <ClInclude Include="config.h" />
+    <ClInclude Include="config_behaviour.h" />
+    <ClInclude Include="config_conversion.h" />
+    <ClInclude Include="config_database.h" />
+    <ClInclude Include="config_features.h" />
+    <ClInclude Include="config_ios.h" />
+    <ClInclude Include="corefoundation.h" />
+    <ClInclude Include="dopdb.h" />
+    <ClInclude Include="file_adder.h" />
+    <ClInclude Include="file_adder_conversion.h" />
+    <ClInclude Include="file_remover.h" />
+    <ClInclude Include="gapless.h" />
+    <ClInclude Include="gapless_scanner.h" />
+    <ClInclude Include="helpers.h" />
+    <ClInclude Include="iPhoneCalc.h" />
+    <ClInclude Include="ipod_manager.h" />
+    <ClInclude Include="ipod_scanner.h" />
+    <ClInclude Include="item_properties.h" />
+    <ClInclude Include="itunesdb.h" />
+    <ClInclude Include="load_to_playlist.h" />
+    <ClInclude Include="lock.h" />
+    <ClInclude Include="mach_error.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="maintenance.h" />
+    <ClInclude Include="mobile_device_definitions.h" />
+    <ClInclude Include="mobile_device_error.h" />
+    <ClInclude Include="mobile_device_v2.h" />
+    <ClInclude Include="mp4.h" />
+    <ClInclude Include="photodb.h" />
+    <ClInclude Include="photo_browser.h" />
+    <ClInclude Include="plist.h" />
+    <ClInclude Include="prepare.h" />
+    <ClInclude Include="reader.h" />
+    <ClInclude Include="remove_files.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="results.h" />
+    <ClInclude Include="send_files.h" />
+    <ClInclude Include="shadowdb.h" />
+    <ClInclude Include="shell.h" />
+    <ClInclude Include="smart_playlist_editor.h" />
+    <ClInclude Include="smart_playlist_processor.h" />
+    <ClInclude Include="speech.h" />
+    <ClInclude Include="sqlite.h" />
+    <ClInclude Include="sync.h" />
+    <ClInclude Include="sync_logic.h" />
+    <ClInclude Include="vendored\bitreader_helper.h" />
+    <ClInclude Include="vendored\file_move_helper.h" />
+    <ClInclude Include="vendored\mp3_utils.h" />
+    <ClInclude Include="wine_support.h" />
+    <ClInclude Include="writer.h" />
+    <ClInclude Include="writer_sort_helpers.h" />
+    <ClInclude Include="zlib.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="api.cpp" />
+    <ClCompile Include="browse.cpp" />
+    <ClCompile Include="cfobject.cpp" />
+    <ClCompile Include="config.cpp" />
+    <ClCompile Include="config_behaviour.cpp" />
+    <ClCompile Include="config_conversion.cpp" />
+    <ClCompile Include="config_database.cpp" />
+    <ClCompile Include="config_features.cpp" />
+    <ClCompile Include="config_ios.cpp" />
+    <ClCompile Include="context_menu.cpp" />
+    <ClCompile Include="device_info.cpp" />
+    <ClCompile Include="file_adder.cpp" />
+    <ClCompile Include="file_adder_conversion.cpp" />
+    <ClCompile Include="file_adder_conversion_manager.cpp" />
+    <ClCompile Include="file_adder_helpers.cpp" />
+    <ClCompile Include="file_remover.cpp" />
+    <ClCompile Include="gapless.cpp" />
+    <ClCompile Include="gapless_scanner.cpp" />
+    <ClCompile Include="helpers.cpp" />
+    <ClCompile Include="ipod_manager.cpp" />
+    <ClCompile Include="ipod_scanner.cpp" />
+    <ClCompile Include="item_properties.cpp" />
+    <ClCompile Include="itunesdb.cpp" />
+    <ClCompile Include="itunesdb_helpers.cpp" />
+    <ClCompile Include="itunesdb_mappings.cpp" />
+    <ClCompile Include="itunesdb_playlist.cpp" />
+    <ClCompile Include="itunesdb_track.cpp" />
+    <ClCompile Include="load_to_playlist.cpp" />
+    <ClCompile Include="lock.cpp" />
+    <ClCompile Include="main_menu.cpp" />
+    <ClCompile Include="mobile_device_cfobject.cpp" />
+    <ClCompile Include="mobile_device_filesystem.cpp" />
+    <ClCompile Include="mobile_device_syslog_relay.cpp" />
+    <ClCompile Include="mobile_device_v2.cpp" />
+    <ClCompile Include="mp3.cpp" />
+    <ClCompile Include="mp4.cpp" />
+    <ClCompile Include="panel.cpp" />
+    <ClCompile Include="photodb.cpp" />
+    <ClCompile Include="photo_browser.cpp" />
+    <ClCompile Include="plist.cpp" />
+    <ClCompile Include="prepare.cpp" />
+    <ClCompile Include="reader.cpp" />
+    <ClCompile Include="reader_albumlist.cpp" />
+    <ClCompile Include="reader_artistlist.cpp" />
+    <ClCompile Include="reader_cache.cpp" />
+    <ClCompile Include="reader_dopdb.cpp" />
+    <ClCompile Include="reader_playcounts.cpp" />
+    <ClCompile Include="reader_playlists.cpp" />
+    <ClCompile Include="reader_purchases.cpp" />
+    <ClCompile Include="remove_files.cpp" />
+    <ClCompile Include="results.cpp" />
+    <ClCompile Include="send_files.cpp" />
+    <ClCompile Include="shell.cpp" />
+    <ClCompile Include="smart_playlist_editor.cpp" />
+    <ClCompile Include="smart_playlist_processor.cpp" />
+    <ClCompile Include="speech.cpp" />
+    <ClCompile Include="sqlite.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="sync.cpp" />
+    <ClCompile Include="vendored\file_move_helper.cpp" />
+    <ClCompile Include="vendored\mp3_utils.cpp" />
+    <ClCompile Include="video_tagger.cpp" />
+    <ClCompile Include="video_thumbnailer.cpp" />
+    <ClCompile Include="wine_support.cpp" />
+    <ClCompile Include="writer.cpp" />
+    <ClCompile Include="writer_dopdb.cpp" />
+    <ClCompile Include="writer_itunesdb.cpp" />
+    <ClCompile Include="writer_itunessd.cpp" />
+    <ClCompile Include="writer_sqlite.cpp" />
+    <ClCompile Include="zlib.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="folder.ico" />
+    <Image Include="ipod.ico" />
+    <Image Include="ipodflat.ico" />
+    <Image Include="playlist.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="foo_dop.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\columns_ui-sdk\columns_ui-sdk.vcxproj">
+      <Project>{93ec0ede-01cd-4fb0-b8e8-4f2a027e026e}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\dop-sdk\dop-sdk.vcxproj">
+      <Project>{4e751798-e95b-4837-878f-e4732d2a2807}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\fbh\fbh.vcxproj">
+      <Project>{84d30275-d3d7-4867-82d2-8031a53dce20}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\foobar2000\foobar2000_component_client\foobar2000_component_client.vcxproj">
+      <Project>{71ad2674-065b-48f5-b8b0-e1f9d3892081}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\foobar2000\SDK\foobar2000_SDK.vcxproj">
+      <Project>{e8091321-d79d-4575-86ef-064ea1a4a20d}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\mmh\mmh.vcxproj">
+      <Project>{c90a19c3-554d-4037-b4d3-bd12c1f1ad86}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\pfc\pfc.vcxproj">
+      <Project>{ebfffb4e-261d-44d3-b89c-957b31a0bf9c}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\sqlite\sqlite.vcxproj">
+      <Project>{91736591-1ffa-42e8-95ff-0b1891fe3952}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\ui_helpers\ui_helpers.vcxproj">
+      <Project>{a8c4298d-00f5-46f7-91ba-f503fd581590}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\zlib-1.2.5\contrib\vstudio\vc15\zlibstat.vcxproj">
+      <Project>{745dec58-ebb3-47a9-a9b8-4c6627c01bf8}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
