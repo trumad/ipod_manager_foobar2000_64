@@ -12,7 +12,7 @@ The iPod manager SDK source code (contained in the `dop-sdk` directory) is relea
 
 ## Building
 
-1. Clone the repo (use `git clone --recursive` to clone all submodules at the same time).
+1. Clone the repo (all the SDKs it depends on are included in the tree).
 
 2. Install `ms-gsl` and `wil` using [Vcpkg](https://github.com/Microsoft/vcpkg).
 
